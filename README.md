@@ -1,21 +1,50 @@
-<<<<<<< HEAD
-# food_ui
+#  Food Delivery App UI (Flutter)
 
-A new Flutter project.
+A modern and clean **Food Delivery App UI** built using Flutter.  
+This project focuses on creating a beautiful and responsive UI for a food ordering application.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+##  Screenshots
 
-A few resources to get you started if this is your first Flutter project:
+###  Home Screen
+![Home Screen](assets/images/home_screen.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+###  Food Details Screen
+![Food Details Screen](assets/images/food_details.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# food_delivery_app_ui
->>>>>>> ca2c874a260a9122219899ed4176da6777d48691
+---
+
+##  Features
+
+- Modern and clean UI design
+- Smooth gradients & overlay effects
+- Reusable UI components
+- Responsive layout
+- Beautiful food cards
+- Easy to extend for backend integration
+
+---
+
+##  Built With
+
+- Flutter
+- Dart
+- Material Design
+
+---
+
+##  Project Structure
+
+```text
+lib/
+ ├── food_home_screen.dart
+ ├── widgets/
+ │    ├── feature_card.dart
+ │    ├── big_card.dart
+ ├── main.dart
+
+assets/
+ └── images/
+      ├── home_screen.png
+      └── food_details.png
