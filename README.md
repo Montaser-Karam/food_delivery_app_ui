@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # food_ui
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# food_delivery_app_ui
+>>>>>>> ca2c874a260a9122219899ed4176da6777d48691
